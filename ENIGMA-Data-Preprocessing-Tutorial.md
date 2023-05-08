@@ -1,4 +1,4 @@
-# Before You Begin - Required Software
+## Before You Begin - Required Software
 
 
 ## [Step_1 Script](https://github.com/rcali21/ENIGMA_DWI_Training/blob/main/processing_scripts/step_1.sh) - PCA-Based Denoising
