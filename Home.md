@@ -2,11 +2,11 @@ Welcome to the ENIGMA_DWI_Training wiki!
 
 
 
-## Step_1 Script - PCA-Based Denoising
+## [Step_1 Script](https://github.com/rcali21/ENIGMA_DWI_Training/blob/main/processing_scripts/step_1.sh) - PCA-Based Denoising
 
 [dwidenoise](https://mrtrix.readthedocs.io/en/dev/dwi_preprocessing/denoising.html)
 
 
-## Step_2 Script - Removal of Gibbs Ringing Artifacts
+## [Step_2 Script](https://github.com/rcali21/ENIGMA_DWI_Training/blob/main/processing_scripts/step_2.sh) - Removal of Gibbs Ringing Artifacts
 
 [mrdegibbs](https://mrtrix.readthedocs.io/en/dev/reference/commands/mrdegibbs.html)
