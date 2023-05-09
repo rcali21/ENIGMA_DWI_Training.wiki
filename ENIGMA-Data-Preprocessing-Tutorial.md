@@ -41,11 +41,15 @@ MRtrix3 - https://www.mrtrix.org/download/
 [mrdegibbs](https://mrtrix.readthedocs.io/en/dev/reference/commands/mrdegibbs.html)
 
 
-## Step_3 Script - Creating a Brain Mask With Brain Extraction Tool (BET)
+## Step_3 Script - Creating a Brain Mask With [Brain Extraction Tool (BET)](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/BET)
 
 
 ## Step_4 Script - Eddy Current and Motion Correction
 
-## Step_5 Script - Creating a Post-Eddy Brain Mask With Brain Extraction Tool (BET)
+[dwifslpreproc](https://mrtrix.readthedocs.io/en/dev/reference/commands/dwifslpreproc.html)
+
+## Step_5 Script - Creating a Post-Eddy Brain Mask With [Brain Extraction Tool (BET)](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/BET)
 
 ## Step_6 Script - Fitting Tensors to The Diffusion Volume
+
+[dtifit](https://users.fmrib.ox.ac.uk/~behrens/fdt_docs/fdt_dtifit.html)
