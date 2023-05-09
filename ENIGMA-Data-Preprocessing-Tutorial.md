@@ -45,3 +45,7 @@ MRtrix3 - https://www.mrtrix.org/download/
 
 
 ## Step_4 Script - Eddy Current and Motion Correction
+
+## Step_5 Script - Creating a Post-Eddy Brain Mask With Brain Extraction Tool (BET)
+
+## Step_6 Script - Fitting Tensors to The Diffusion Volume
