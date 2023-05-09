@@ -10,35 +10,41 @@ MRtrix3 - https://www.mrtrix.org/download/
 ### Diffusion-Weighted Imaging (DWI) Volume Files and Corresponding Gradient Tables
 * There are 4 files that are required for us to reach our end goal in diffusion-weighted image processing of fitting a specific model to our data. In this case, we are focused on fitting the diffusion tensor model or 'DTI'. These required files are detailed below with explanations as to how they integrate with the main DWI volume.
 
+
 ### 1 . The DWI Volume 
+* Here we can see a screen capture of the header of our DWI volume in our terminal. We used the command '[mrinfo](https://mrtrix.readthedocs.io/en/dev/reference/commands/mrinfo.html)' to generate an output containing the image header information. In this case, we can see that our image is of 128 x 128 x 75 x 65 dimensions. This means that we have a 3-dimensional image of matrix size 128x128x75 with 64 diffusion volumes plus 1 b0 volume. In the movie, we can see our diffusion volumes from volume 0 to 64 (the bright image at the end being our b0 volume).
+
+
 
 <div style="display:flex; justify-content:space-between;">
   <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/2c8f3e5f-16dd-4ebe-a3bc-9f6e3e61adc4" width="600">
   <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/acdb0f70-be69-4ac7-bc6d-98f7ecf84280" width="600" style="align-self: flex-end; margin-top: 20px;">
 </div>
 
-
-
-
-
-* Here we can see a screen capture of the header of our DWI volume in our terminal. We used the command '[mrinfo](https://mrtrix.readthedocs.io/en/dev/reference/commands/mrinfo.html)' to generate an output containing the image header information. In this case, we can see that our image is of 128 x 128 x 75 x 65 dimensions. This means that we have a 3-dimensional image of matrix size 128x128x75 with 64 diffusion volumes plus 1 b0 volume. In the movie, we can see our diffusion volumes from volume 0 to 64 (the bright image at the end being our b0 volume).
+***
 
 ### 2. The DWI JSON File
 
 <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/bfb25767-e018-4da3-a5c4-d1f32263ee4e" alt="dwi_json" width="400"/>
 
+***
+
 ### The DWI bvec and bval files
 
 ### 3. **bvecs**
+
+***
 
 <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/21eb1429-3806-466e-8161-4cd13d426c18" alt="dwi_bvec" width="400"/>
 
 ### 4. **bvals**
 
+
+
 <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/6061a87d-b7b5-422b-9d73-6572cf06f0b3" alt="dwi_bval" width="400"/>
 
 
-
+***
 # Preprocessing Pipeline
 
 ## [Step_1 Script](https://github.com/rcali21/ENIGMA_DWI_Training/blob/main/processing_scripts/step_1.sh) - PCA-Based Denoising
