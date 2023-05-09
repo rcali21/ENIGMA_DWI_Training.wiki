@@ -21,7 +21,7 @@ MRtrix3 - https://www.mrtrix.org/download/
 
 
 
-* Here we can see a screen capture of the header of our DWI volume (pictured left). We used the command '[mrinfo](https://mrtrix.readthedocs.io/en/dev/reference/commands/mrinfo.html)' to generate an output containing the image header information. In this case, we can see that our image is of 128 x 128 x 75 x 65 dimensions. This means that we have a 3-dimensional image of matrix size 128x128x75 with 64 diffusion volumes plus 1 b0 volume. In the movie on the right, we can see our diffusion volumes from volume 0 to 64 (the bright image being our b0 volume).
+* Here we can see a screen capture of the header of our DWI volume in our terminal. We used the command '[mrinfo](https://mrtrix.readthedocs.io/en/dev/reference/commands/mrinfo.html)' to generate an output containing the image header information. In this case, we can see that our image is of 128 x 128 x 75 x 65 dimensions. This means that we have a 3-dimensional image of matrix size 128x128x75 with 64 diffusion volumes plus 1 b0 volume. In the movie, we can see our diffusion volumes from volume 0 to 64 (the bright image at the end being our b0 volume).
 
 ### 2. The DWI JSON File
 
