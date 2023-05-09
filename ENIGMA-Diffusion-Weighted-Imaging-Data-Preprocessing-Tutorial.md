@@ -13,6 +13,7 @@ MRtrix3 - https://www.mrtrix.org/download/
 ### 1 . The DWI Volume 
 
 <img width="703" alt="Screenshot 2023-05-09 at 1 43 42 PM" src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/2c8f3e5f-16dd-4ebe-a3bc-9f6e3e61adc4">
+* Here we can see a screen capture of the header of our DWI volume. We used the command '[mrinfo](https://mrtrix.readthedocs.io/en/dev/reference/commands/mrinfo.html)' to generate an output containing the image header information. In this case, we can see that our image is of 128 x 128 x 75 x 65 dimensions. This means that we have a 3-dimensional image of matrix size 128x128x75 with 64 diffusion volumes plus 1 b0 volume.
 
 ### 2. The DWI JSON File
 
