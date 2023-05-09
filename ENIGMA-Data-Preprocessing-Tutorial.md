@@ -44,4 +44,4 @@ MRtrix3 - https://www.mrtrix.org/download/
 ## Step_3 Script - Creating a Brain Mask With Brain Extraction Tool (BET)
 
 
-## Step_4 Script - 
+## Step_4 Script - Eddy Current and Motion Correction
