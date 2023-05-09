@@ -14,13 +14,14 @@ MRtrix3 - https://www.mrtrix.org/download/
 
 <div style="display:flex; justify-content:space-between;">
   <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/2c8f3e5f-16dd-4ebe-a3bc-9f6e3e61adc4" width="600">
-  <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/acdb0f70-be69-4ac7-bc6d-98f7ecf84280" width="600">
+  <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/acdb0f70-be69-4ac7-bc6d-98f7ecf84280" width="600" style="align-self: flex-end; margin-top: 20px;">
 </div>
 
 
 
 
-* Here we can see a screen capture of the header of our DWI volume (pictured right). We used the command '[mrinfo](https://mrtrix.readthedocs.io/en/dev/reference/commands/mrinfo.html)' to generate an output containing the image header information. In this case, we can see that our image is of 128 x 128 x 75 x 65 dimensions. This means that we have a 3-dimensional image of matrix size 128x128x75 with 64 diffusion volumes plus 1 b0 volume. In the movie on the right we can see our diffusion volumes from volume 0 to 64 (the bright image being our b0 volume).
+
+* Here we can see a screen capture of the header of our DWI volume (pictured left). We used the command '[mrinfo](https://mrtrix.readthedocs.io/en/dev/reference/commands/mrinfo.html)' to generate an output containing the image header information. In this case, we can see that our image is of 128 x 128 x 75 x 65 dimensions. This means that we have a 3-dimensional image of matrix size 128x128x75 with 64 diffusion volumes plus 1 b0 volume. In the movie on the right, we can see our diffusion volumes from volume 0 to 64 (the bright image being our b0 volume).
 
 ### 2. The DWI JSON File
 
@@ -55,7 +56,8 @@ Gibbs ringing artifacts are often seen in magnetic resonance imaging (MRI) where
   </a>
 </p>
 
-<div align="left">https://mriquestions.com/gibbs-artifact.html</div>
+[https://mriquestions.com/gibbs-artifact.html](https://mriquestions.com/gibbs-artifact.html)
+
 
 
 
