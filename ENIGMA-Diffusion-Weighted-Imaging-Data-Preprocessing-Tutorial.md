@@ -7,23 +7,24 @@ MRtrix3 - https://www.mrtrix.org/download/
 
 ## First Steps - Understanding Your Data
 
-## Diffusion-Weighted Imaging (DWI) Volume Files and Corresponding Gradient Tables
+### Diffusion-Weighted Imaging (DWI) Volume Files and Corresponding Gradient Tables
+* There are 4 files that are required for us to reach our end goal in diffusion-weighted image processing of fitting a specific model to our data. In this case, we are focused on fitting the diffusion tensor model or 'DTI'. These required files are detailed below with explanations as to how they integrate with the main DWI volume.
 
-### The DWI Volume 
+### 1 . The DWI Volume 
 
 <img width="703" alt="Screenshot 2023-05-09 at 1 43 42 PM" src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/2c8f3e5f-16dd-4ebe-a3bc-9f6e3e61adc4">
 
-### The DWI JSON File
+### 2. The DWI JSON File
 
 <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/bfb25767-e018-4da3-a5c4-d1f32263ee4e" alt="dwi_json" width="400"/>
 
 ### The DWI bvec and bval files
 
-**bvecs**
+### 3. **bvecs**
 
 <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/21eb1429-3806-466e-8161-4cd13d426c18" alt="dwi_bvec" width="400"/>
 
-**bvals**
+### 4. **bvals**
 
 <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/6061a87d-b7b5-422b-9d73-6572cf06f0b3" alt="dwi_bval" width="400"/>
 
