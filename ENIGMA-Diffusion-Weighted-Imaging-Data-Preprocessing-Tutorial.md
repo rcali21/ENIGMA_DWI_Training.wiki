@@ -10,8 +10,10 @@ MRtrix3 - https://www.mrtrix.org/download/
 * There are 4 files that are required for us to reach our end goal in diffusion-weighted image processing of fitting a specific model to our data. In this case, we are focused on fitting the diffusion tensor model or 'DTI'. These required files are detailed below with explanations as to how they integrate with the main DWI volume.
 
 * This tutorial uses the data included in this repository that can be found [here](https://github.com/rcali21/ENIGMA_DWI_Training/tree/main/data) which assumes a directory structure like the one pictured below.
-<img width="752" alt="Screenshot 2023-05-09 at 7 34 19 PM" src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/ce650dc6-f594-469b-976e-e47cf907f86a">
 
+<div style="display:flex; justify-content:space-between;">
+  <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/ce650dc6-f594-469b-976e-e47cf907f86a" width="700" style="align-self: flex-end; margin-top: 20px;">
+</div>
 
 
 ### 1 . The DWI Volume 
@@ -20,7 +22,7 @@ MRtrix3 - https://www.mrtrix.org/download/
 
 
 <div style="display:flex; justify-content:space-between;">
-  <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/2c8f3e5f-16dd-4ebe-a3bc-9f6e3e61adc4" width="600" style="align-self: flex-end; margin-top: 20px;">
+  <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/2c8f3e5f-16dd-4ebe-a3bc-9f6e3e61adc4" width="700" style="align-self: flex-end; margin-top: 20px;">
 </div>
 
 
