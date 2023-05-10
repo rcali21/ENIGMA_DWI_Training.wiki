@@ -88,6 +88,9 @@ Gibbs ringing artifacts are often seen in magnetic resonance imaging (MRI) where
 
 ## Step_3 Script - Creating a Brain Mask With [Brain Extraction Tool (BET)](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/BET)
 
+<img width="1000" alt="Screenshot 2023-05-09 at 7 26 41 PM" src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/b6682783-9eb3-41b0-bec4-a88a0109839b">
+
+
 
 ## Step_4 Script - Eddy Current and Motion Correction
 
