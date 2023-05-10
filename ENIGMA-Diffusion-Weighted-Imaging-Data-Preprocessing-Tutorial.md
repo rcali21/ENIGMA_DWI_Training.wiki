@@ -9,6 +9,10 @@ MRtrix3 - https://www.mrtrix.org/download/
 ### Diffusion-Weighted Imaging (DWI) Volume Files and Corresponding Gradient Tables
 * There are 4 files that are required for us to reach our end goal in diffusion-weighted image processing of fitting a specific model to our data. In this case, we are focused on fitting the diffusion tensor model or 'DTI'. These required files are detailed below with explanations as to how they integrate with the main DWI volume.
 
+* This tutorial uses the data included in this repository that can be found [here](https://github.com/rcali21/ENIGMA_DWI_Training/tree/main/data) which assumes a directory structure like the one pictured below.
+<img width="752" alt="Screenshot 2023-05-09 at 7 34 19 PM" src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/ce650dc6-f594-469b-976e-e47cf907f86a">
+
+
 
 ### 1 . The DWI Volume 
 * Here we can see a screen capture of the header of our DWI volume in our terminal. We used the command '[mrinfo](https://mrtrix.readthedocs.io/en/dev/reference/commands/mrinfo.html)' to generate an output containing the image header information. In this case, we can see that our image is of 128 x 128 x 75 x 65 dimensions. This means that we have a 3-dimensional image of matrix size 128x128x75 with 64 diffusion volumes plus 1 b0 volume. In the movie, we can see our diffusion volumes from volume 0 to 64 (the bright image at the end being our b0 volume).
