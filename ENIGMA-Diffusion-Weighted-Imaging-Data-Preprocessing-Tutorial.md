@@ -64,8 +64,8 @@ MRtrix3 - https://www.mrtrix.org/download/
 
 **Pre and Post-denoising**
 <p align="left">
-  <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/b65d1774-b497-4583-a11e-3424409b94f1" alt="Image 1" width="300">
-  <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/e0a6999e-1ae1-4c58-8bd5-effb8379cd5f" alt="Image 2" width="300">
+  <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/b65d1774-b497-4583-a11e-3424409b94f1" alt="Image 1" width="200">
+  <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/e0a6999e-1ae1-4c58-8bd5-effb8379cd5f" alt="Image 2" width="200">
 </p>
 
 
@@ -78,9 +78,10 @@ Gibbs ringing artifacts are often seen in magnetic resonance imaging (MRI) where
 
 
 
+<p align="left">
+  <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/9ba3acb6-c778-4c93-9e51-edd668baf5e1" alt="Image 1" width="300">
+</p>
 
-
-![image](https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/9ba3acb6-c778-4c93-9e51-edd668baf5e1)
 
 [https://mriquestions.com/gibbs-artifact.html](https://mriquestions.com/gibbs-artifact.html)
 
@@ -94,7 +95,7 @@ Gibbs ringing artifacts are often seen in magnetic resonance imaging (MRI) where
 
 ## [Step_3 Script](https://github.com/rcali21/ENIGMA_DWI_Training/blob/main/processing_scripts/step_3.sh) - Creating a Brain Mask With [Brain Extraction Tool (BET)](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/BET)
 
-<img width="1000" alt="Screenshot 2023-05-09 at 7 26 41 PM" src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/b6682783-9eb3-41b0-bec4-a88a0109839b">
+<img width="800" alt="Screenshot 2023-05-09 at 7 26 41 PM" src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/b6682783-9eb3-41b0-bec4-a88a0109839b">
 
 
 
