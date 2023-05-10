@@ -60,7 +60,7 @@ MRtrix3 - https://www.mrtrix.org/download/
 
 ## [Step_1 Script](https://github.com/rcali21/ENIGMA_DWI_Training/blob/main/processing_scripts/step_1.sh) - PCA-Based Denoising
 
-[dwidenoise](https://mrtrix.readthedocs.io/en/dev/dwi_preprocessing/denoising.html)
+**Command:** [dwidenoise](https://mrtrix.readthedocs.io/en/dev/dwi_preprocessing/denoising.html)
 
 **Pre and Post-denoising**
 <p align="left">
@@ -90,7 +90,7 @@ Source: [mriquestions/gibbs-artifact](https://mriquestions.com/gibbs-artifact.ht
 
  
 
-[mrdegibbs](https://mrtrix.readthedocs.io/en/dev/reference/commands/mrdegibbs.html)
+**Command:** [mrdegibbs](https://mrtrix.readthedocs.io/en/dev/reference/commands/mrdegibbs.html)
 
 
 ## [Step_3 Script](https://github.com/rcali21/ENIGMA_DWI_Training/blob/main/processing_scripts/step_3.sh) - Creating a Brain Mask With [Brain Extraction Tool (BET)](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/BET)
@@ -99,13 +99,16 @@ Source: [mriquestions/gibbs-artifact](https://mriquestions.com/gibbs-artifact.ht
 
 * In this step, we create a mask containing solely the brain tissue, removing the skull and all non-brain tissue from the DWI volume. This new brain-only volume will be used as our input to the next step where we will correct for Eddy-induced currents and motion-related artifacts. 
 
+**Command:** [BET](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/BET)
 
 ## Step_4 Script - Eddy Current and Motion Correction
 
-[dwifslpreproc](https://mrtrix.readthedocs.io/en/dev/reference/commands/dwifslpreproc.html)
+**Command:** [dwifslpreproc](https://mrtrix.readthedocs.io/en/dev/reference/commands/dwifslpreproc.html)
 
 ## Step_5 Script - Creating a Post-Eddy Brain Mask With [Brain Extraction Tool (BET)](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/BET)
 
+**Command:** [BET](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/BET)
+
 ## Step_6 Script - Fitting Tensors to The Diffusion Volume
 
-[dtifit](https://users.fmrib.ox.ac.uk/~behrens/fdt_docs/fdt_dtifit.html)
+**Command:** [dtifit](https://users.fmrib.ox.ac.uk/~behrens/fdt_docs/fdt_dtifit.html)
