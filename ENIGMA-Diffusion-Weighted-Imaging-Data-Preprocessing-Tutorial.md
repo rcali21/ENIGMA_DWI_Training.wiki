@@ -4,7 +4,6 @@ FSL - https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FslInstallation
 MRtrix3 - https://www.mrtrix.org/download/
 
 
-
 ## First Steps - Understanding Your Data
 
 ### Diffusion-Weighted Imaging (DWI) Volume Files and Corresponding Gradient Tables
@@ -58,15 +57,24 @@ MRtrix3 - https://www.mrtrix.org/download/
 [dwidenoise](https://mrtrix.readthedocs.io/en/dev/dwi_preprocessing/denoising.html)
 
 
+<p align="left">
+    <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/b65d1774-b497-4583-a11e-3424409b94f1" width="300">
+    <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/e0a6999e-1ae1-4c58-8bd5-effb8379cd5f" width="300">
+  </a>
+</p>
+
+
+
+
 ## [Step_2 Script](https://github.com/rcali21/ENIGMA_DWI_Training/blob/main/processing_scripts/step_2.sh) - Removal of Gibbs Ringing Artifacts
 
 Gibbs ringing artifacts are often seen in magnetic resonance imaging (MRI) where we are transforming MR signals into a series of 2D images. This occurs when we reduce our sample of frequencies when constructing a Fourier series. Gibbs artifacts can be seen in the image to the right.
 
-<p align="left">
-  <a href="https://mriquestions.com/gibbs-artifact.html">
-    <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/d83f7fd1-728e-46ac-bff0-d105b83e7efe" width="300">
-  </a>
-</p>
+
+
+
+
+![image](https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/9ba3acb6-c778-4c93-9e51-edd668baf5e1)
 
 [https://mriquestions.com/gibbs-artifact.html](https://mriquestions.com/gibbs-artifact.html)
 
