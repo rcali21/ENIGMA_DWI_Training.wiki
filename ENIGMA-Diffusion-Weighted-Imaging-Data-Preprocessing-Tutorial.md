@@ -103,14 +103,14 @@ Source: [mriquestions/gibbs-artifact](https://mriquestions.com/gibbs-artifact.ht
 
 **Command:** [BET](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/BET)
 
-## Step_4 Script - Eddy Current and Motion Correction
+## [Step_4 Script](https://github.com/rcali21/ENIGMA_DWI_Training/blob/main/processing_scripts/step_4.sh) - Eddy Current and Motion Correction
 
 **Command:** [dwifslpreproc](https://mrtrix.readthedocs.io/en/dev/reference/commands/dwifslpreproc.html)
 
-## Step_5 Script - Creating a Post-Eddy Brain Mask With [Brain Extraction Tool (BET)](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/BET)
+## [Step_5 Script](https://github.com/rcali21/ENIGMA_DWI_Training/blob/main/processing_scripts/step_5.sh) - Creating a Post-Eddy Brain Mask With [Brain Extraction Tool (BET)](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/BET)
 
 **Command:** [BET](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/BET)
 
-## Step_6 Script - Fitting Tensors to The Diffusion Volume
+## [Step_6 Script](https://github.com/rcali21/ENIGMA_DWI_Training/blob/main/processing_scripts/step_6.sh) - Fitting Tensors to The Diffusion Volume
 
 **Command:** [dtifit](https://users.fmrib.ox.ac.uk/~behrens/fdt_docs/fdt_dtifit.html)
