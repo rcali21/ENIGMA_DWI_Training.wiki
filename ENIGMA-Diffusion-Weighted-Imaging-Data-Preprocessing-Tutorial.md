@@ -83,7 +83,7 @@ Gibbs ringing artifacts are often seen in magnetic resonance imaging (MRI) where
 </p>
 
 
-[https://mriquestions.com/gibbs-artifact.html](https://mriquestions.com/gibbs-artifact.html)
+Source: [mriquestions/gibbs-artifact](https://mriquestions.com/gibbs-artifact.html)
 
 
 
