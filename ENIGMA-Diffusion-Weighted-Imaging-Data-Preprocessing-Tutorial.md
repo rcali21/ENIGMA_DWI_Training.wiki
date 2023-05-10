@@ -36,7 +36,7 @@ MRtrix3 - https://www.mrtrix.org/download/
 
 ### 2. The DWI JSON File
 
-<img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/bfb25767-e018-4da3-a5c4-d1f32263ee4e" alt="dwi_json" width="400"/>
+<img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/bfb25767-e018-4da3-a5c4-d1f32263ee4e" alt="dwi_json" width="450"/>
 
 ***
 
@@ -46,13 +46,13 @@ MRtrix3 - https://www.mrtrix.org/download/
 
 ***
 
-<img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/21eb1429-3806-466e-8161-4cd13d426c18" alt="dwi_bvec" width="400"/>
+<img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/21eb1429-3806-466e-8161-4cd13d426c18" alt="dwi_bvec" width="450"/>
 
 ### 4. **bvals**
 
 
 
-<img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/6061a87d-b7b5-422b-9d73-6572cf06f0b3" alt="dwi_bval" width="400"/>
+<img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/6061a87d-b7b5-422b-9d73-6572cf06f0b3" alt="dwi_bval" width="450"/>
 
 
 ***
