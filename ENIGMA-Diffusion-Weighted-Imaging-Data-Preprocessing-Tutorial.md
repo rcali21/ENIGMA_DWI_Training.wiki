@@ -17,7 +17,12 @@ MRtrix3 - https://www.mrtrix.org/download/
 
 
 <div style="display:flex; justify-content:space-between;">
-  <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/2c8f3e5f-16dd-4ebe-a3bc-9f6e3e61adc4" width="600">
+  <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/2c8f3e5f-16dd-4ebe-a3bc-9f6e3e61adc4" width="600" style="align-self: flex-end; margin-top: 20px;">
+</div>
+
+
+**The entire diffusion volume as a movie.**
+<div style="display:flex; justify-content:space-between;">
   <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/8dc65784-fd06-4d6e-bb6c-3c6762ed0393" width="300" style="align-self: flex-end; margin-top: 20px;">
 </div>
 
