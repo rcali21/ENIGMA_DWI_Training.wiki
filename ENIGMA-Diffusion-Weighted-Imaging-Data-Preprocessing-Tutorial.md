@@ -97,6 +97,7 @@ Gibbs ringing artifacts are often seen in magnetic resonance imaging (MRI) where
 
 <img width="800" alt="Screenshot 2023-05-09 at 7 26 41 PM" src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/b6682783-9eb3-41b0-bec4-a88a0109839b">
 
+* In this step, we create a mask containing solely the brain tissue, removing the skull and all non-brain tissue from the DWI volume. This new brain-only volume will be used as our input to the next step where we will correct for Eddy-induced currents and motion artifacts. 
 
 
 ## Step_4 Script - Eddy Current and Motion Correction
