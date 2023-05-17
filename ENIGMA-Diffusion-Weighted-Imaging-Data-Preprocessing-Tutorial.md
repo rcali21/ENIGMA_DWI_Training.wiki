@@ -93,7 +93,7 @@ Source: [mriquestions/gibbs-artifact](https://mriquestions.com/gibbs-artifact.ht
 **Command:** [mrdegibbs](https://mrtrix.readthedocs.io/en/dev/reference/commands/mrdegibbs.html)
 
 
-## [Step_3 Script](https://github.com/rcali21/ENIGMA_DWI_Training/blob/main/processing_scripts/step_3.sh) - Creating a Brain Mask With [Brain Extraction Tool (BET)](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/BET)
+## [Step_3 Script](https://github.com/rcali21/ENIGMA_DWI_Training/blob/main/processing_scripts/step_3.sh) - Creating a Brain Mask With dwi2mask [dwi2mask](https://mrtrix.readthedocs.io/en/dev/reference/commands/dwi2mask.html)
 
 * In this step, we create a mask containing solely the brain tissue, removing the skull and all non-brain tissue from the DWI volume. This new brain-only volume will be used as our input to the next step where we will correct for Eddy-induced currents and motion-related artifacts. 
 
@@ -101,15 +101,15 @@ Source: [mriquestions/gibbs-artifact](https://mriquestions.com/gibbs-artifact.ht
 <img width="800" alt="Screenshot 2023-05-09 at 7 26 41 PM" src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/b6682783-9eb3-41b0-bec4-a88a0109839b">
 
 
-**Command:** [BET](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/BET)
+**Command:** [dwi2mask](https://mrtrix.readthedocs.io/en/dev/reference/commands/dwi2mask.html)
 
 ## [Step_4 Script](https://github.com/rcali21/ENIGMA_DWI_Training/blob/main/processing_scripts/step_4.sh) - Eddy Current and Motion Correction
 
 **Command:** [dwifslpreproc](https://mrtrix.readthedocs.io/en/dev/reference/commands/dwifslpreproc.html)
 
-## [Step_5 Script](https://github.com/rcali21/ENIGMA_DWI_Training/blob/main/processing_scripts/step_5.sh) - Creating a Post-Eddy Brain Mask With [Brain Extraction Tool (BET)](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/BET)
+## [Step_5 Script](https://github.com/rcali21/ENIGMA_DWI_Training/blob/main/processing_scripts/step_5.sh) - Creating a Post-Eddy Brain Mask With [dwi2mask](https://mrtrix.readthedocs.io/en/dev/reference/commands/dwi2mask.html)
 
-**Command:** [BET](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/BET)
+**Command:** [dwi2mask](https://mrtrix.readthedocs.io/en/dev/reference/commands/dwi2mask.html)
 
 ## [Step_6 Script](https://github.com/rcali21/ENIGMA_DWI_Training/blob/main/processing_scripts/step_6.sh) - Fitting Tensors to The Diffusion Volume
 
