@@ -63,6 +63,10 @@ MRtrix3 - https://www.mrtrix.org/download/
 **Command:** [dwidenoise](https://mrtrix.readthedocs.io/en/dev/dwi_preprocessing/denoising.html)
 
 **Pre and Post-denoising**
+
+* Here you can see the results of performing principal component analysis(PCA)-based denoising on our data. Pictured left is the raw volume, and right the denoised volume.
+
+
 <p align="left">
   <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/b65d1774-b497-4583-a11e-3424409b94f1" alt="Image 1" width="200">
   <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/e0a6999e-1ae1-4c58-8bd5-effb8379cd5f" alt="Image 2" width="200">
