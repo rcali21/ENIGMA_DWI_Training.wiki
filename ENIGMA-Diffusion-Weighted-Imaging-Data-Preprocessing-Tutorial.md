@@ -109,6 +109,9 @@ Source: [mriquestions/gibbs-artifact](https://mriquestions.com/gibbs-artifact.ht
 
 ## [Step_5 Script](https://github.com/rcali21/ENIGMA_DWI_Training/blob/main/processing_scripts/step_5.sh) - Creating a Post-Eddy Brain Mask With [dwi2mask](https://mrtrix.readthedocs.io/en/dev/reference/commands/dwi2mask.html)
 
+Now that we have corrected our data for eddy-induced currents, we must mask the corrected data to ensure that when we perform tensor fitting in the final step, it is only done within the corrected brain area. We apply the mask that is generated in this step to the command in step 6 with the -m option.
+
+
 **Command:** [dwi2mask](https://mrtrix.readthedocs.io/en/dev/reference/commands/dwi2mask.html)
 
 ## [Step_6 Script](https://github.com/rcali21/ENIGMA_DWI_Training/blob/main/processing_scripts/step_6.sh) - Fitting Tensors to The Diffusion Volume
