@@ -36,6 +36,8 @@ MRtrix3 - https://www.mrtrix.org/download/
 
 ### 2. The DWI JSON File
 
+* Below the JSON files associated with our acquisition is displayed. This file should be generated when you convert your raw dicom data to nifti (.nii or .nii.gz). The JSON file or "sidecar" contains a wide variety of information pertaining to data acquisition. 
+
 <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/bfb25767-e018-4da3-a5c4-d1f32263ee4e" alt="dwi_json" width="450"/>
 
 ***
