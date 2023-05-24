@@ -95,7 +95,7 @@ Source: [mriquestions/gibbs-artifact](https://mriquestions.com/gibbs-artifact.ht
 
 ## [Step_3 Script](https://github.com/rcali21/ENIGMA_DWI_Training/blob/main/processing_scripts/step_3.sh) - Creating a Brain Mask With dwi2mask [dwi2mask](https://mrtrix.readthedocs.io/en/dev/reference/commands/dwi2mask.html)
 
-* In this step, we create a mask containing solely the brain tissue, removing the skull and all non-brain tissue from the DWI volume. This new brain-only volume will be used as our input to the next step where we will correct for Eddy-induced currents and motion-related artifacts. 
+* In this step, we create a mask containing solely the brain tissue, removing the skull and all non-brain tissue from the DWI volume. This new brain-only volume will be used as our input to the next step where we will correct for Eddy-induced currents and motion-related artifacts. NOTE: The performance of dwi2mask can vary widely from dataset to dataset, and brain to brain. To account for this, it is recommended that you download the development version of MRtrix which includes an option to explore masking across several different algorithms when running the dwi2mask command. Additionally, it offers the option to generate a 'consensus' mask by averaging the results from several masking algorithms.  
 
 
 <img width="800" alt="Screenshot 2023-05-09 at 7 26 41 PM" src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/b6682783-9eb3-41b0-bec4-a88a0109839b">
