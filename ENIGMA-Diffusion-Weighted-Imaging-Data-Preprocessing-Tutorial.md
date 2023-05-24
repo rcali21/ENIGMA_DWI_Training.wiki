@@ -115,5 +115,7 @@ Source: [mriquestions/gibbs-artifact](https://mriquestions.com/gibbs-artifact.ht
 
 <img width="800" alt="Screenshot 2023-05-23 at 4 31 22 PM" src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/5a7c6cba-f019-4b20-8b85-270f717675a3">
 
+<img width="800" alt="Screenshot 2023-05-23 at 5 14 56 PM" src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/14be82b8-d545-4b57-98c1-18553145b67f">
+
 
 **Command:** [dtifit](https://users.fmrib.ox.ac.uk/~behrens/fdt_docs/fdt_dtifit.html)
