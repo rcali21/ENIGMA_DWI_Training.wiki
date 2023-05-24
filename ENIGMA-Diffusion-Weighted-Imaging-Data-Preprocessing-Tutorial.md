@@ -38,7 +38,7 @@ MRtrix3 - https://www.mrtrix.org/download/
 
 * Below the JSON files associated with our acquisition is displayed. This file should be generated when you convert your raw dicom data to nifti (.nii or .nii.gz). The JSON file or "sidecar" contains a wide variety of information pertaining to data acquisition. 
 
-*For our purposes, we are most interested in the fields "EstimatedTotalReadoutTime" and "PhaseEncodingAxis." Readout time tells us the time it took the MRI scanner to acquire the data and phase encoding axis tells us the direction at which the acquisition began and ended. Phase encoding axis is generally Anterior-Posterior, Superior-Inferior, or Left-Right, and can also be the inverse. We will note the readout time as 0.045 and save this to be used in our dwifslpreproc command when we do eddy current correction.
+* For our purposes, we are most interested in the fields "EstimatedTotalReadoutTime" and "PhaseEncodingAxis." Readout time tells us the time it took the MRI scanner to acquire the data and phase encoding axis tells us the direction at which the acquisition began and ended. Phase encoding axis is generally Anterior-Posterior, Superior-Inferior, or Left-Right, and can also be the inverse. We will note the readout time as 0.045 and save this to be used in our dwifslpreproc command when we do eddy current correction.
 
 <img src="https://github.com/rcali21/ENIGMA_DWI_Training/assets/71532882/bfb25767-e018-4da3-a5c4-d1f32263ee4e" alt="dwi_json" width="450"/>
 
